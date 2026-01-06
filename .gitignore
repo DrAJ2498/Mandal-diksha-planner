@@ -1,0 +1,13 @@
+# Security
+credentials.json
+token.json
+
+# Python cache
+__pycache__/
+
+# Large Data Files (NASA Ephemeris)
+*.bsp
+
+# Virtual Environments
+venv/
+env/
